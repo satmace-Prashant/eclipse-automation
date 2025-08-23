@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-12T16:42:55 IST" name="Default suite" finished-at="2025-08-12T16:44:22 IST" duration-ms="86915">
+    <groups>
+    </groups>
+    <test started-at="2025-08-12T16:42:55 IST" name="Default test" finished-at="2025-08-12T16:44:22 IST" duration-ms="86915">
+      <class name="SatmaCE.Master.BOM">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SatmaCE.Master.BOM@5e5d171f]" started-at="2025-08-12T16:42:55 IST" name="setUp" finished-at="2025-08-12T16:43:05 IST" duration-ms="9586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fillBOMFormWithRandomName()[pri:0, instance:SatmaCE.Master.BOM@5e5d171f]" started-at="2025-08-12T16:43:05 IST" name="fillBOMFormWithRandomName" finished-at="2025-08-12T16:44:22 IST" duration-ms="77265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillBOMFormWithRandomName -->
+      </class> <!-- SatmaCE.Master.BOM -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
